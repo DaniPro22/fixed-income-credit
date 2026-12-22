@@ -1,0 +1,1114 @@
+{
+  "universe": {
+    "bonds": 2255,
+    "issuers": 613,
+    "tickers": 532,
+    "financial_share": 0.44878,
+    "callable_share": 0.727273,
+    "fixed_callable": 1295,
+    "fixed_callable_within_6m_of_maturity": 0.972973,
+    "fixed_to_floating": 345,
+    "fixed_to_floating_below_par": 150,
+    "unrated": 390,
+    "high_yield": 10,
+    "pd_vs_rating_rank_corr": 0.225591,
+    "mean_ytw": 0.02901,
+    "mean_duration": 3.91827,
+    "calendar_days": 732,
+    "business_days": 513,
+    "spikes_removed": 22,
+    "gaps_forward_filled": 316,
+    "bonds_priced_first_day": 2169
+  },
+  "curve": {
+    "2025-10-10 00:00:00": {
+      "years": 0.024658,
+      "gap_bp": 0.020657
+    },
+    "2025-10-17 00:00:00": {
+      "years": 0.043836,
+      "gap_bp": 0.007926
+    },
+    "2025-11-03 00:00:00": {
+      "years": 0.090411,
+      "gap_bp": 0.014756
+    },
+    "2025-12-03 00:00:00": {
+      "years": 0.172603,
+      "gap_bp": 0.014205
+    },
+    "2026-01-05 00:00:00": {
+      "years": 0.263014,
+      "gap_bp": 0.020798
+    },
+    "2026-02-03 00:00:00": {
+      "years": 0.342466,
+      "gap_bp": -0.247983
+    },
+    "2026-03-03 00:00:00": {
+      "years": 0.419178,
+      "gap_bp": 0.027087
+    },
+    "2026-04-07 00:00:00": {
+      "years": 0.515068,
+      "gap_bp": 0.03086
+    },
+    "2026-05-04 00:00:00": {
+      "years": 0.589041,
+      "gap_bp": 0.034947
+    },
+    "2026-06-03 00:00:00": {
+      "years": 0.671233,
+      "gap_bp": 0.037318
+    },
+    "2026-07-03 00:00:00": {
+      "years": 0.753425,
+      "gap_bp": 0.03884
+    },
+    "2026-08-03 00:00:00": {
+      "years": 0.838356,
+      "gap_bp": 0.038834
+    },
+    "2026-09-03 00:00:00": {
+      "years": 0.923288,
+      "gap_bp": 0.039215
+    },
+    "2026-10-05 00:00:00": {
+      "years": 1.010959,
+      "gap_bp": 0.038982
+    },
+    "2027-04-05 00:00:00": {
+      "years": 1.509589,
+      "gap_bp": 0.026866
+    },
+    "2027-10-04 00:00:00": {
+      "years": 2.008219,
+      "gap_bp": 0.013244
+    },
+    "2028-10-03 00:00:00": {
+      "years": 3.008219,
+      "gap_bp": -0.00603
+    },
+    "2029-10-03 00:00:00": {
+      "years": 4.008219,
+      "gap_bp": 7.996735
+    },
+    "2030-10-03 00:00:00": {
+      "years": 5.008219,
+      "gap_bp": 7.870844
+    },
+    "2031-10-03 00:00:00": {
+      "years": 6.008219,
+      "gap_bp": 7.317755
+    },
+    "2032-10-04 00:00:00": {
+      "years": 7.013699,
+      "gap_bp": 6.924009
+    },
+    "2033-10-03 00:00:00": {
+      "years": 8.010959,
+      "gap_bp": 7.063418
+    },
+    "2034-10-03 00:00:00": {
+      "years": 9.010959,
+      "gap_bp": 6.359623
+    },
+    "2035-10-03 00:00:00": {
+      "years": 10.010959,
+      "gap_bp": 0.141162
+    },
+    "2036-10-03 00:00:00": {
+      "years": 11.013699,
+      "gap_bp": -0.032826
+    },
+    "2037-10-05 00:00:00": {
+      "years": 12.019178,
+      "gap_bp": -0.032417
+    },
+    "2040-10-03 00:00:00": {
+      "years": 15.016438,
+      "gap_bp": -0.017182
+    },
+    "2045-10-03 00:00:00": {
+      "years": 20.019178,
+      "gap_bp": -0.008585
+    },
+    "2050-10-03 00:00:00": {
+      "years": 25.021918,
+      "gap_bp": -0.024082
+    },
+    "2055-10-04 00:00:00": {
+      "years": 30.027397,
+      "gap_bp": -0.037408
+    },
+    "2065-10-05 00:00:00": {
+      "years": 40.038356,
+      "gap_bp": -0.150175
+    },
+    "2075-10-03 00:00:00": {
+      "years": 50.038356,
+      "gap_bp": -0.213805
+    }
+  },
+  "pricing": {
+    "share_model_above_market": 1.0,
+    "mean_error": 3.382222,
+    "median_error": 2.364283,
+    "mean_spread": 75.318594,
+    "median_spread": 71.818542,
+    "min_spread": 3.704026,
+    "max_spread": 270.190198,
+    "spread_change_if_supplied_curve": {
+      "(0, 3]": -0.016241,
+      "(3, 9]": -6.383649,
+      "(9, 50]": -1.47217
+    }
+  },
+  "spreads": {
+    "table": {
+      "const": {
+        "coef": 12.762085,
+        "se": 3.913496,
+        "t": 3.261045
+      },
+      "duration": {
+        "coef": 9.700618,
+        "se": 1.515293,
+        "t": 6.401812
+      },
+      "duration>2": {
+        "coef": 1.913775,
+        "se": 1.830681,
+        "t": 1.045389
+      },
+      "duration>4": {
+        "coef": -3.451427,
+        "se": 1.028123,
+        "t": -3.357018
+      },
+      "duration>7": {
+        "coef": -4.433155,
+        "se": 0.854147,
+        "t": -5.190154
+      },
+      "rating AAA/AA": {
+        "coef": -17.782747,
+        "se": 2.398718,
+        "t": -7.413438
+      },
+      "rating BBB": {
+        "coef": 14.282537,
+        "se": 1.519445,
+        "t": 9.399835
+      },
+      "rating HY": {
+        "coef": 49.051086,
+        "se": 11.037088,
+        "t": 4.444206
+      },
+      "rating NR": {
+        "coef": 18.010954,
+        "se": 2.061927,
+        "t": 8.735009
+      },
+      "Sr Non Preferred": {
+        "coef": -1.593974,
+        "se": 2.407138,
+        "t": -0.662187
+      },
+      "Sr Preferred": {
+        "coef": -5.758104,
+        "se": 1.879102,
+        "t": -3.064284
+      },
+      "Subordinated": {
+        "coef": 21.334083,
+        "se": 2.526093,
+        "t": 8.445485
+      },
+      "Jr Subordinated": {
+        "coef": 72.617534,
+        "se": 19.041041,
+        "t": 3.813738
+      },
+      "Secured": {
+        "coef": 17.376762,
+        "se": 5.515336,
+        "t": 3.150626
+      },
+      "Financial": {
+        "coef": 9.395494,
+        "se": 1.692175,
+        "t": 5.552318
+      },
+      "fixed-to-floating": {
+        "coef": 9.921946,
+        "se": 1.619847,
+        "t": 6.125235
+      },
+      "log size": {
+        "coef": 2.027616,
+        "se": 1.652891,
+        "t": 1.226709
+      },
+      "coupon": {
+        "coef": 2.956583,
+        "se": 0.331562,
+        "t": 8.917144
+      },
+      "bid-ask (bp of yield)": {
+        "coef": 0.193845,
+        "se": 0.169637,
+        "t": 1.142703
+      }
+    },
+    "r2": 0.706822,
+    "n": 2255,
+    "nested_r2": {
+      "rating": 0.107338,
+      "+ duration": 0.456932,
+      "+ structure and sector": 0.706118,
+      "+ bid-ask": 0.706822
+    }
+  },
+  "liquidity": {
+    "1": {
+      "bid_ask_pct": 0.149005,
+      "duration": 1.657972,
+      "spread": 51.170513,
+      "spread_controlled": -0.240715
+    },
+    "2": {
+      "bid_ask_pct": 0.220724,
+      "duration": 2.518148,
+      "spread": 62.068783,
+      "spread_controlled": -1.129393
+    },
+    "3": {
+      "bid_ask_pct": 0.3033,
+      "duration": 3.521866,
+      "spread": 72.937939,
+      "spread_controlled": -0.850691
+    },
+    "4": {
+      "bid_ask_pct": 0.409165,
+      "duration": 4.88756,
+      "spread": 85.625344,
+      "spread_controlled": -0.56196
+    },
+    "5": {
+      "bid_ask_pct": 0.651319,
+      "duration": 7.005802,
+      "spread": 104.79039,
+      "spread_controlled": 2.782759
+    }
+  },
+  "approximation": {
+    "-200": {
+      "mean_move": 7.942806,
+      "error_duration": 0.535117,
+      "error_with_convexity": 0.03633
+    },
+    "-100": {
+      "mean_move": 3.832913,
+      "error_duration": 0.129069,
+      "error_with_convexity": 0.004372
+    },
+    "-50": {
+      "mean_move": 1.883633,
+      "error_duration": 0.031711,
+      "error_with_convexity": 0.000537
+    },
+    "50": {
+      "mean_move": -1.821266,
+      "error_duration": 0.030656,
+      "error_with_convexity": 0.000518
+    },
+    "100": {
+      "mean_move": -3.583218,
+      "error_duration": 0.120626,
+      "error_with_convexity": 0.00407
+    },
+    "200": {
+      "mean_move": -6.940385,
+      "error_duration": 0.467304,
+      "error_with_convexity": 0.031483
+    }
+  },
+  "equal_weight": {
+    "profile": {
+      "2023-10-02 00:00:00": {
+        "bonds": 2169.0,
+        "duration": 5.575504,
+        "ytw": 0.045777,
+        "shortest_maturity": 3.0
+      },
+      "2023-11-01 00:00:00": {
+        "bonds": 2186.0,
+        "duration": 5.506182,
+        "ytw": 0.044646,
+        "shortest_maturity": 2.917808
+      },
+      "2023-12-01 00:00:00": {
+        "bonds": 2250.0,
+        "duration": 5.467117,
+        "ytw": 0.039217,
+        "shortest_maturity": 2.835616
+      },
+      "2024-01-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.41202,
+        "ytw": 0.035266,
+        "shortest_maturity": 2.747945
+      },
+      "2024-02-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.342133,
+        "ytw": 0.03534,
+        "shortest_maturity": 2.665753
+      },
+      "2024-03-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.261571,
+        "ytw": 0.037781,
+        "shortest_maturity": 2.586301
+      },
+      "2024-04-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.197079,
+        "ytw": 0.036219,
+        "shortest_maturity": 2.49863
+      },
+      "2024-05-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.117269,
+        "ytw": 0.038432,
+        "shortest_maturity": 2.419178
+      },
+      "2024-06-03 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 5.046732,
+        "ytw": 0.037851,
+        "shortest_maturity": 2.328767
+      },
+      "2024-07-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.979169,
+        "ytw": 0.037993,
+        "shortest_maturity": 2.252055
+      },
+      "2024-08-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.92735,
+        "ytw": 0.033547,
+        "shortest_maturity": 2.167123
+      },
+      "2024-09-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.83923,
+        "ytw": 0.034321,
+        "shortest_maturity": 2.079452
+      },
+      "2024-10-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.795247,
+        "ytw": 0.030748,
+        "shortest_maturity": 2.0
+      },
+      "2024-11-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.708567,
+        "ytw": 0.032866,
+        "shortest_maturity": 1.915068
+      },
+      "2024-12-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.658584,
+        "ytw": 0.029338,
+        "shortest_maturity": 1.830137
+      },
+      "2025-01-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.56533,
+        "ytw": 0.03138,
+        "shortest_maturity": 1.745205
+      },
+      "2025-02-03 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.495265,
+        "ytw": 0.030375,
+        "shortest_maturity": 1.657534
+      },
+      "2025-03-03 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.427089,
+        "ytw": 0.030348,
+        "shortest_maturity": 1.580822
+      },
+      "2025-04-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.347842,
+        "ytw": 0.031701,
+        "shortest_maturity": 1.50137
+      },
+      "2025-05-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.280141,
+        "ytw": 0.030063,
+        "shortest_maturity": 1.419178
+      },
+      "2025-06-02 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.209471,
+        "ytw": 0.029659,
+        "shortest_maturity": 1.331507
+      },
+      "2025-07-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.141934,
+        "ytw": 0.029117,
+        "shortest_maturity": 1.252055
+      },
+      "2025-08-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 4.065272,
+        "ytw": 0.028882,
+        "shortest_maturity": 1.167123
+      },
+      "2025-09-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 3.981868,
+        "ytw": 0.029385,
+        "shortest_maturity": 1.082192
+      },
+      "2025-10-01 00:00:00": {
+        "bonds": 2255.0,
+        "duration": 3.91827,
+        "ytw": 0.02901,
+        "shortest_maturity": 1.0
+      }
+    },
+    "performance": {
+      "net": {
+        "total_return": 0.154067,
+        "annual_return": 0.073073,
+        "annual_vol": 0.033179,
+        "max_drawdown": -0.019974
+      },
+      "gross": {
+        "total_return": 0.15449,
+        "annual_return": 0.073267,
+        "annual_vol": 0.033189,
+        "max_drawdown": -0.019949
+      },
+      "price_only": {
+        "total_return": 0.104375,
+        "annual_return": 0.050078,
+        "annual_vol": 0.033592,
+        "max_drawdown": -0.021968
+      },
+      "benchmark": {
+        "total_return": 0.138705,
+        "annual_return": 0.066019,
+        "annual_vol": 0.029349,
+        "max_drawdown": -0.017616
+      }
+    },
+    "tracking": {
+      "beta": 1.198493,
+      "correlation": 0.987646,
+      "tracking_error": 0.008617,
+      "excess_annual": 0.007054
+    },
+    "drivers": {
+      "const": {
+        "coef": 0.110396,
+        "se": 0.019761,
+        "t": 5.586678
+      },
+      "Bobl return (%)": {
+        "coef": 1.004317,
+        "se": 0.049818,
+        "t": 20.159564
+      },
+      "change in Main (bp)": {
+        "coef": -0.058546,
+        "se": 0.007161,
+        "t": -8.175489
+      }
+    },
+    "drivers_r2": 0.867691,
+    "monthly_turnover": 0.007439,
+    "total_cost": 0.002107
+  },
+  "mandate": {
+    "table": {
+      "Literal mandate": {
+        "bonds": 12,
+        "ytw": 0.033204,
+        "ytw_ask": 0.032524,
+        "duration": 3.0,
+        "spread_bp": 121.989978,
+        "cheapness_bp": 49.751131,
+        "hy_or_unrated": 0.1,
+        "bbb_or_lower": 0.9,
+        "largest_ticker": 0.15,
+        "top_sector": "Consumer, Cyclical",
+        "top_sector_weight": 0.352156,
+        "half_spread_bp": 17.246627
+      },
+      "With guardrails": {
+        "bonds": 16,
+        "ytw": 0.031652,
+        "ytw_ask": 0.031028,
+        "duration": 3.0,
+        "spread_bp": 107.371262,
+        "cheapness_bp": 31.986423,
+        "hy_or_unrated": 0.1,
+        "bbb_or_lower": 0.925,
+        "largest_ticker": 0.1,
+        "top_sector": "Consumer, Cyclical",
+        "top_sector_weight": 0.35,
+        "half_spread_bp": 15.420365
+      },
+      "Relative value": {
+        "bonds": 20,
+        "ytw": 0.029055,
+        "ytw_ask": 0.028438,
+        "duration": 2.363902,
+        "spread_bp": 88.580947,
+        "cheapness_bp": 32.29587,
+        "hy_or_unrated": 0.05,
+        "bbb_or_lower": 0.75,
+        "largest_ticker": 0.05,
+        "top_sector": "Consumer, Cyclical",
+        "top_sector_weight": 0.35,
+        "half_spread_bp": 13.227663
+      }
+    },
+    "checks": {
+      "Literal mandate": {
+        "bonds": true,
+        "duration": true,
+        "hy_or_unrated": true,
+        "issue": true,
+        "issuer": true,
+        "size": true,
+        "not_subordinated": true,
+        "sector": true
+      },
+      "With guardrails": {
+        "bonds": true,
+        "duration": true,
+        "hy_or_unrated": true,
+        "issue": true,
+        "issuer": true,
+        "size": true,
+        "not_subordinated": true,
+        "sector": true
+      },
+      "Relative value": {
+        "bonds": true,
+        "duration": true,
+        "hy_or_unrated": true,
+        "issue": true,
+        "issuer": true,
+        "size": true,
+        "not_subordinated": true,
+        "sector": true
+      }
+    }
+  },
+  "frontier": {
+    "1.5": {
+      "Literal mandate": 0.027476,
+      "With guardrails": 0.027214
+    },
+    "2.0": {
+      "Literal mandate": 0.029255,
+      "With guardrails": 0.028872
+    },
+    "2.5": {
+      "Literal mandate": 0.030954,
+      "With guardrails": 0.030034
+    },
+    "3.0": {
+      "Literal mandate": 0.032524,
+      "With guardrails": 0.031028
+    },
+    "3.5": {
+      "Literal mandate": 0.034007,
+      "With guardrails": 0.031959
+    },
+    "4.0": {
+      "Literal mandate": 0.035437,
+      "With guardrails": 0.032748
+    },
+    "5.0": {
+      "Literal mandate": 0.03757,
+      "With guardrails": 0.033967
+    },
+    "6.0": {
+      "Literal mandate": 0.039272,
+      "With guardrails": 0.034267
+    },
+    "7.0": {
+      "Literal mandate": 0.040649,
+      "With guardrails": 0.034267
+    }
+  },
+  "walk_forward": {
+    "table": {
+      "Literal mandate": {
+        "total_return": 0.208787,
+        "annual_return": 0.102431,
+        "annual_vol": 0.018953,
+        "max_drawdown": -0.010419,
+        "quarterly_turnover": 0.971999,
+        "cost_total": 0.013291
+      },
+      "With guardrails": {
+        "total_return": 0.163847,
+        "annual_return": 0.081159,
+        "annual_vol": 0.019216,
+        "max_drawdown": -0.010735,
+        "quarterly_turnover": 0.903514,
+        "cost_total": 0.008829
+      },
+      "Relative value": {
+        "total_return": 0.141324,
+        "annual_return": 0.070347,
+        "annual_vol": 0.018792,
+        "max_drawdown": -0.010258,
+        "quarterly_turnover": 1.089605,
+        "cost_total": 0.009534
+      },
+      "Short eligible pool": {
+        "total_return": 0.108473,
+        "annual_return": 0.05439,
+        "annual_vol": 0.019136,
+        "max_drawdown": -0.010307,
+        "quarterly_turnover": 0.429668,
+        "cost_total": 0.004064
+      }
+    }
+  },
+  "hedge": {
+    "risk": {
+      "dv01": 3097.81542,
+      "cs01": 3097.815495,
+      "key_rate": {
+        "1.0": 222.929951,
+        "2.0": 1137.92351,
+        "5.0": 1317.306293,
+        "10.0": 419.655665,
+        "20.0": 0.0
+      }
+    },
+    "futures": {
+      "Schatz": {
+        "dv01_contract": 19.2,
+        "exact": 161.344553,
+        "contracts": 161.0,
+        "residual_dv01": 6.61542,
+        "dv01_short_100": 1177.81542
+      },
+      "Bobl": {
+        "dv01_contract": 54.4,
+        "exact": 56.945136,
+        "contracts": 57.0,
+        "residual_dv01": -2.98458,
+        "dv01_short_100": -2342.18458
+      },
+      "Bund": {
+        "dv01_contract": 100.0,
+        "exact": 30.978154,
+        "contracts": 31.0,
+        "residual_dv01": -2.18458,
+        "dv01_short_100": -6902.18458
+      }
+    },
+    "pair": {
+      "centre_years": 4.287494,
+      "Schatz": 38,
+      "Bobl": 43
+    },
+    "main_notional": 6884034.432357,
+    "futures_reading": {
+      "Schatz": {
+        "supplied": 1.92,
+        "price": 106.995,
+        "implied_duration": 1.794476,
+        "basket_min": 1.75,
+        "basket_max": 2.25
+      },
+      "Bobl": {
+        "supplied": 5.44,
+        "price": 117.86,
+        "implied_duration": 4.615646,
+        "basket_min": 4.5,
+        "basket_max": 5.5
+      },
+      "Bund": {
+        "supplied": 10.0,
+        "price": 128.59,
+        "implied_duration": 7.776654,
+        "basket_min": 8.5,
+        "basket_max": 10.5
+      }
+    },
+    "effectiveness": {
+      "Unhedged": {
+        "weekly_vol_eur": 29054.778813,
+        "variance_reduction": 0.0
+      },
+      "Schatz": {
+        "weekly_vol_eur": 27801.335213,
+        "variance_reduction": 0.08442
+      },
+      "Bobl": {
+        "weekly_vol_eur": 25154.716192,
+        "variance_reduction": 0.250445
+      },
+      "Bund": {
+        "weekly_vol_eur": 23838.855147,
+        "variance_reduction": 0.326813
+      },
+      "Schatz + Bobl": {
+        "weekly_vol_eur": 25429.322203,
+        "variance_reduction": 0.23399
+      }
+    },
+    "weeks": 49,
+    "credit_test": {
+      "rates only": {
+        "weekly_vol_eur": 25429.322203,
+        "variance_reduction_vs_unhedged": 0.23399
+      },
+      "rates + Main at CS01": {
+        "weekly_vol_eur": 18877.706302,
+        "variance_reduction_vs_unhedged": 0.577853
+      },
+      "rates + Main at realised beta": {
+        "weekly_vol_eur": 16741.550715,
+        "variance_reduction_vs_unhedged": 0.667986
+      },
+      "rates + Main 10m": {
+        "weekly_vol_eur": 17214.472353,
+        "variance_reduction_vs_unhedged": 0.648963
+      }
+    },
+    "realised_cs01": 5691.587468,
+    "realised_cs01_t": 8.03364,
+    "main_spread": 55.33318,
+    "protection_cost_eur": 38091.551637,
+    "spread_income_eur": 107371.261781,
+    "scenarios": {
+      "-100": {
+        "-25": 397826.530891,
+        "0": 316534.500159,
+        "50": 156563.794561,
+        "100": 0.0,
+        "200": -303266.46371
+      },
+      "-50": {
+        "-25": 236117.511344,
+        "0": 156563.794561,
+        "50": 0.0,
+        "100": -153247.474496,
+        "200": -450142.136646
+      },
+      "0": {
+        "-25": 77861.761016,
+        "0": 0.0,
+        "50": -153247.474496,
+        "100": -303266.46371,
+        "200": -593957.083852
+      },
+      "50": {
+        "-25": -77032.724059,
+        "0": -153247.474496,
+        "50": -303266.46371,
+        "100": -450142.136646,
+        "200": -734791.401755
+      },
+      "100": {
+        "-25": -228655.145259,
+        "0": -303266.46371,
+        "50": -450142.136646,
+        "100": -593957.083852,
+        "200": -872722.774119
+      }
+    },
+    "scenarios_hedged": {
+      "-100": {
+        "-25": 13501.143527,
+        "0": 9654.500159,
+        "50": 4574.569289,
+        "100": 2901.549456,
+        "200": 9416.635202
+      },
+      "-50": {
+        "-25": 5232.12398,
+        "0": 3123.794561,
+        "50": 1450.774728,
+        "100": 3094.07496,
+        "200": 15980.962266
+      },
+      "0": {
+        "-25": 416.373652,
+        "0": 0.0,
+        "50": 1643.300232,
+        "100": 6515.085746,
+        "200": 25606.01506
+      },
+      "50": {
+        "-25": -1038.111423,
+        "0": 192.525504,
+        "50": 5064.311018,
+        "100": 13079.41281,
+        "200": 38211.697157
+      },
+      "100": {
+        "-25": 779.467377,
+        "0": 3613.53629,
+        "50": 11628.638082,
+        "100": 22704.465604,
+        "200": 53720.324793
+      }
+    }
+  },
+  "relative_value": {
+    "ic": {
+      "2023-11-01 00:00:00": {
+        "ic": 0.427273,
+        "slope": 0.38101,
+        "n": 2166.0
+      },
+      "2023-12-01 00:00:00": {
+        "ic": 0.580212,
+        "slope": 0.721019,
+        "n": 2231.0
+      },
+      "2024-01-02 00:00:00": {
+        "ic": 0.558642,
+        "slope": 0.931673,
+        "n": 2236.0
+      },
+      "2024-02-01 00:00:00": {
+        "ic": 0.504668,
+        "slope": 0.776541,
+        "n": 2236.0
+      },
+      "2024-03-01 00:00:00": {
+        "ic": 0.361268,
+        "slope": 0.376122,
+        "n": 2236.0
+      },
+      "2024-04-02 00:00:00": {
+        "ic": 0.240627,
+        "slope": 0.444956,
+        "n": 2236.0
+      },
+      "2024-05-01 00:00:00": {
+        "ic": 0.425948,
+        "slope": 0.466111,
+        "n": 2238.0
+      },
+      "2024-06-03 00:00:00": {
+        "ic": 0.235467,
+        "slope": 0.325436,
+        "n": 2238.0
+      },
+      "2024-07-01 00:00:00": {
+        "ic": 0.261344,
+        "slope": 0.418372,
+        "n": 2238.0
+      },
+      "2024-08-01 00:00:00": {
+        "ic": 0.304725,
+        "slope": 0.656871,
+        "n": 2238.0
+      },
+      "2024-09-02 00:00:00": {
+        "ic": 0.041604,
+        "slope": 0.081426,
+        "n": 2238.0
+      },
+      "2024-10-01 00:00:00": {
+        "ic": 0.395137,
+        "slope": 0.736202,
+        "n": 2239.0
+      },
+      "2024-11-01 00:00:00": {
+        "ic": 0.141423,
+        "slope": 0.13779,
+        "n": 2240.0
+      },
+      "2024-12-02 00:00:00": {
+        "ic": 0.343339,
+        "slope": 0.519444,
+        "n": 2239.0
+      },
+      "2025-01-02 00:00:00": {
+        "ic": 0.358702,
+        "slope": 0.417383,
+        "n": 2240.0
+      },
+      "2025-02-03 00:00:00": {
+        "ic": 0.429609,
+        "slope": 0.650611,
+        "n": 2240.0
+      },
+      "2025-03-03 00:00:00": {
+        "ic": -0.084402,
+        "slope": -0.024654,
+        "n": 2240.0
+      },
+      "2025-04-01 00:00:00": {
+        "ic": -0.039923,
+        "slope": -0.16166,
+        "n": 2240.0
+      },
+      "2025-05-01 00:00:00": {
+        "ic": 0.498789,
+        "slope": 0.724619,
+        "n": 2240.0
+      },
+      "2025-06-02 00:00:00": {
+        "ic": 0.441547,
+        "slope": 0.600684,
+        "n": 2240.0
+      },
+      "2025-07-01 00:00:00": {
+        "ic": 0.389191,
+        "slope": 0.498871,
+        "n": 2240.0
+      },
+      "2025-08-01 00:00:00": {
+        "ic": 0.263645,
+        "slope": 0.403438,
+        "n": 2240.0
+      },
+      "2025-09-01 00:00:00": {
+        "ic": 0.347677,
+        "slope": 0.520663,
+        "n": 2240.0
+      }
+    },
+    "ic_mean": 0.322892,
+    "ic_t": 8.822448,
+    "slope_mean": 0.460997,
+    "robustness": {
+      "Base case": {
+        "gross_bp": 20.866825,
+        "net_bp": 14.554373,
+        "t_net": 3.826348,
+        "net_first_half": 23.108522,
+        "net_second_half": 6.71307,
+        "beta_to_main": -1.967044,
+        "t_beta": -5.99444
+      },
+      "Without the ten best tickers": {
+        "gross_bp": 18.149413,
+        "net_bp": 11.407967,
+        "t_net": 3.60665,
+        "net_first_half": 18.554773,
+        "net_second_half": 4.856729,
+        "beta_to_main": -1.69709,
+        "t_beta": -6.605296
+      },
+      "Investment grade only": {
+        "gross_bp": 17.682334,
+        "net_bp": 11.105752,
+        "t_net": 3.404102,
+        "net_first_half": 17.420784,
+        "net_second_half": 5.316973,
+        "beta_to_main": -1.73559,
+        "t_beta": -6.826929
+      },
+      "Fixed senior only": {
+        "gross_bp": 21.057208,
+        "net_bp": 14.407636,
+        "t_net": 3.846617,
+        "net_first_half": 23.19983,
+        "net_second_half": 6.348125,
+        "beta_to_main": -1.929281,
+        "t_beta": -5.879262
+      },
+      "Signal without ratings": {
+        "gross_bp": 22.490928,
+        "net_bp": 18.167075,
+        "t_net": 4.102572,
+        "net_first_half": 28.427443,
+        "net_second_half": 8.761737,
+        "beta_to_main": -2.327908,
+        "t_beta": -6.127305
+      }
+    },
+    "quintiles": {
+      "1": {
+        "gross": 0.055399,
+        "net": 0.047681,
+        "turnover": 0.384146
+      },
+      "2": {
+        "gross": 0.06175,
+        "net": 0.04569,
+        "turnover": 0.82129
+      },
+      "3": {
+        "gross": 0.066715,
+        "net": 0.048436,
+        "turnover": 0.917839
+      },
+      "4": {
+        "gross": 0.073515,
+        "net": 0.056968,
+        "turnover": 0.793781
+      },
+      "5": {
+        "gross": 0.097904,
+        "net": 0.089555,
+        "turnover": 0.374838
+      }
+    },
+    "persistence": 0.944014,
+    "dispersion": {
+      "2023-11-01 00:00:00": 60.561194,
+      "2023-12-01 00:00:00": 58.12078,
+      "2024-01-02 00:00:00": 52.099918,
+      "2024-02-01 00:00:00": 42.44804,
+      "2024-03-01 00:00:00": 38.524954,
+      "2024-04-02 00:00:00": 36.952283,
+      "2024-05-01 00:00:00": 34.227425,
+      "2024-06-03 00:00:00": 31.591909,
+      "2024-07-01 00:00:00": 31.441233,
+      "2024-08-01 00:00:00": 29.024855,
+      "2024-09-02 00:00:00": 26.715297,
+      "2024-10-01 00:00:00": 27.485105,
+      "2024-11-01 00:00:00": 24.570318,
+      "2024-12-02 00:00:00": 25.199176,
+      "2025-01-02 00:00:00": 23.843274,
+      "2025-02-03 00:00:00": 22.755385,
+      "2025-03-03 00:00:00": 20.991522,
+      "2025-04-01 00:00:00": 22.06572,
+      "2025-05-01 00:00:00": 24.821912,
+      "2025-06-02 00:00:00": 22.251985,
+      "2025-07-01 00:00:00": 20.349642,
+      "2025-08-01 00:00:00": 18.909373,
+      "2025-09-01 00:00:00": 18.023032,
+      "2025-10-01 00:00:00": 17.231702
+    },
+    "breakeven_exit_rate": {
+      "0.1": 0.174652,
+      "0.2": 0.087326,
+      "0.4": 0.043663
+    },
+    "breakeven_exit_rate_second_half": {
+      "0.1": 0.080557,
+      "0.2": 0.040278,
+      "0.4": 0.020139
+    }
+  }
+}
